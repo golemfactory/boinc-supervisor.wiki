@@ -6,7 +6,7 @@ When server is notified about progress, it can extend the timeout on the fly.
 
 ## Partial results
 
-An application can send partial results to server while it's running. I don't know it it's used in Rosetta, but I noticed that I was gaining reputation points in ClimatePrediction before the task was finished (it takes 2 weeks for a single task to finish there).
+An application can send partial results to server while it's running. I don't know it it's used in Rosetta, but I noticed that I was gaining reputation points in ClimatePrediction before the task was finished (it takes 2 weeks for a single task to finish).
 
 ## Checkpoints
 
