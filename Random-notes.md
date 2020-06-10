@@ -10,7 +10,7 @@ An application can send partial results to server while it's running. I don't kn
 
 ## Checkpoints
 
-BOINC applications are saving computation state, so they can resume if they are stopped for any reason. Probably it could be possible to take the checkpoint data from one provider and resume on another.
+BOINC applications are saving computation state, so they can resume if they are stopped for any reason. But so far I have no idea how to tell an application to resume from it. Probably it could be possible to take the checkpoint data from one provider and resume on another.
 
 ## `init_data.xml`
 
